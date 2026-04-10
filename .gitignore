@@ -1,0 +1,18 @@
+# dependencies
+**/node_modules
+
+# env
+Backend/.env
+Frontend/.env
+
+# builds
+Frontend/dist
+
+# uploads generated artifacts
+Backend/uploads/*.pdf
+Backend/uploads/*.png
+Backend/uploads/*.jpg
+Backend/uploads/*.jpeg
+
+# logs
+*.log
